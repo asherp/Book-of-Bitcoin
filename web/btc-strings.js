@@ -329,6 +329,7 @@ export const LANGS = [
   { id: 'czech', label: 'Čeština' },
   { id: 'german', label: 'Deutsch' },
   { id: 'korean', label: '한국어' },
+  { id: 'sindarin', label: 'Sindarin' },
 ];
 // Mirrors glossia-msg.js's DEFAULT_LANG_ID, restated here for the same reason
 // the storage keys and the roster are: a light page names the choices without
